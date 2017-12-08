@@ -1,4 +1,4 @@
-Welcome to the LTFS world!!
+# Welcome to the LTFS world!!
 
 The LTFS is the filesystem to mount a single tape drive as a filesystem. The LTFS using FUSE to make it filesystem.
 
@@ -10,4 +10,4 @@ At this time, the LTFS format specifications 2.4 is the target. The LTFS format 
 
 The data placement on the tape is defined by the LTFS format specifications.
 
-# Starting LTFS life from [[Quick Start]]. Enjoy!!
+## Starting LTFS life from [[Quick Start]]. Enjoy!!

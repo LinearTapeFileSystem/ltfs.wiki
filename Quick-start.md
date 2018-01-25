@@ -49,6 +49,6 @@ In this command, the ltfs command try to mount the tape drive `/dev/sg43` tp `/l
 
 You can use following command when you want to unmount the tape. The ltfs command try to write down the current meta-data to the tape and close the tape cleanly.
 
-`# umount -o devname=/dev/sg43 /ltfs`
+`# umount ltfs`
 
 One thing you need to pay attention here is it is not a unmount completion when umount command is returned. It just a finish of trigger to notify the unmount request to the ltfs command. Actual unmount is completed when the ltfs command is finished.

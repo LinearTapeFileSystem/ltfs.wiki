@@ -4,11 +4,15 @@ See [README.md](README.md)
 
 # Packaging
 
-Kindly @piste2750 prepared some packaging stuffs
+Kindly piste2750 is maintaining some packaging stuffs
 
 * RPM: https://github.com/piste2750/rpm-ltfs
-* Debian Package: Not available yet
 * Homebrew: https://github.com/piste2750/homebrew-ltfs
+* macOS pkg: https://github.com/piste2750/macpkg-ltfs
+
+Unavailable packages
+
+* Debian Package: Not available yet (Does someone want to do this?)
 
 # How to use
 

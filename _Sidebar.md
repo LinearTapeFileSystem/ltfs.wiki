@@ -1,6 +1,6 @@
 # Basic Usage
-## [[Quick Start]]
-## [[Logging configuration]]
+ - [[Quick Start]]
+ - [[Logging configuration]]
 # For developers
-## The file backend
-## Profiler
+ - [[The file backend]]
+ - [[Profiler]]

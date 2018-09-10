@@ -41,13 +41,25 @@ Device Name = /dev/sg38, Vender ID = IBM    , Product ID = ULT3580-TD6    , Seri
 Device Name = /dev/sg37, Vender ID = IBM    , Product ID = ULT3580-TD7    , Serial Number = 00078D00C2, Product Name = [ULT3580-TD7] .
 ```
 
-## Mount the tape drive
+## Format a tape
 
-After listing the drives, you can mount the tape drive you choose like
+As described into the LTFS format specifications, LTFS uses the partition feature of the tape drive. It means you can't use a tape just after you purchase a tape. You need format the tape before using int on LTFS.
+
+To format a tape, you can use `mkltfs` command like
+
+`# mkltfs -d /dev/sg43`
+
+In this case, `mkltfs` tries to format a tape in the tape drive `/dev/sg43`, serial number 9A700L0077 in the "List tape drives" section.
+
+## Mount a tape through a tape drive
+
+After you prepared a formatted tape, you can mount it through a tape drive like
 
 `# ltfs -o devname=/dev/sg43 /ltfs`
 
-In this command, the ltfs command try to mount the tape drive `/dev/sg43` tp `/ltfs` directory. If mount process is successfully done, you can access to the LTFS tape through `/ltfs` directory.
+In this command, the ltfs command try to mount the tape in the tape drive `/dev/sg43`, serial number 9A700L0077 in the "List tape drives" section, to `/ltfs` directory.
+
+If mount process is successfully done, you can access to the LTFS tape through `/ltfs` directory.
 
 ## Unmount the tape drive
 

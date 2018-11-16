@@ -8,6 +8,29 @@ This page provide information how to configure syslog in each OSs.
 
 `docs/ltfs-log.conf` is the configuration file. Put the file into /etc/rsyslog.d and restart the syslog service. The log is put to /var/log/ltfs.log
 
+## Disable rate limit on RHEL7
+
+There are 2 places to limit log output in RHEL7. One is journald and the other is rsyslog. Technically, a log printed by syslog() is handled by journald and then it is sent to rsyslog. So you need to configure both component to unlimit a number of logs.
+
+### Disable rate limit (journald)
+
+Add following lines to `/etc/systemd/journald.conf`
+
+```
+RateLimitInterval=0
+RateLimitBurst=0
+SystemMaxUse=0
+RuntimeMaxUse=0
+```
+
+### Disable rate limit (rsyslog)
+
+Change `$SystemLogRateLimitInterval` to `0` in `/etc/rsyslog.conf` like below.
+
+```
+$SystemLogRateLimitInterval 0
+```
+
 # The system that uses syslog-ng
 
 `docs/ltfslog` may be the configuration file for syslog-ng. **Anyone does not confirm the behavior at all at this time. Please update this page if you know the way to configure.**

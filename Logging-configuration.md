@@ -25,10 +25,12 @@ RuntimeMaxUse=0
 
 ### Disable rate limit (rsyslog)
 
-Change `$SystemLogRateLimitInterval` to `0` in `/etc/rsyslog.conf` like below.
+Change `$imjournalRatelimitInterval` and `$imjournalRatelimitBurst` to `0` in `/etc/rsyslog.conf` like below.
 
 ```
-$SystemLogRateLimitInterval 0
+# Disable rate limit
+$imjournalRatelimitInterval 0
+$imjournalRatelimitBurst 0
 ```
 
 # The system that uses syslog-ng

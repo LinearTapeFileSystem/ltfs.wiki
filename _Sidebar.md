@@ -1,5 +1,6 @@
 # How to use
  - [[Quick Start]]
+ - [[Command Reference]]
  - [[Logging configuration]]
  - [[Crash dump setting]]
 # For developers

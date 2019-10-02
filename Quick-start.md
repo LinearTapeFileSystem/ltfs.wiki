@@ -61,6 +61,14 @@ In this command, the ltfs command try to mount the tape in the tape drive `/dev/
 
 If mount process is successfully done, you can access to the LTFS tape through `/ltfs` directory.
 
+### Limitation
+
+You must not touch any `st` devices (or `IBMtape` devices if you are using lin_tape driver) while ltfs is mounting a tape. 
+
+Linux may add `/dev/stX` device (or `/dev/IBMtapeX`) to the system. You might get a tape format corruption if you touch `/dev/stX` (or `/dev/IBMtapeX`) while you mount a tape through a sg device. Because /dev/stX (or /dev/IBMtapeX) issues `REWIND` command implicitly when it is opened. 
+
+On the other hand, it is safe to touch `/dev/nstX` (or `/dev/IBMtapeXn`), that isn't issue any `REWIND` command when it is opened.
+
 ## Unmount the tape drive
 
 You can use following command when you want to unmount the tape. The ltfs command try to write down the current meta-data to the tape and close the tape cleanly.

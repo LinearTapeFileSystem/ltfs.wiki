@@ -39,4 +39,16 @@ $imjournalRatelimitBurst 0
 
 # The system that uses ASL (eg: macOS Sierra or later)
 
-`com.ibm.ltfs` is the configuration file. Put the file into /etc/asl and send HUP signal to the `syslogd` by `kill` command like `kill -HUP [pid_of_syslogd]`
+~`com.ibm.ltfs` is the configuration file. Put the file into /etc/asl and send HUP signal to the `syslogd` by `kill` command like `kill -HUP [pid_of_syslogd]`~ 
+
+The method above is corrupted at this time (at least 10.15). You can see the live ltfs log by the command below.
+
+```
+log stream --info --debug --predicate 'process == "ltfs"' --style default
+```
+
+and you can see the log history by the command below
+
+```
+log show --info --debug --predicate 'process == "ltfs"' --style default
+```

@@ -7,6 +7,7 @@
    * [[ltfs_ordered_copy]]
  - [[Logging configuration]]
  - [[Crash dump setting]]
+ - [[HBA info]]
 # For developers
  - [[Architecture of LTFS]]
  - [[The file backend]]

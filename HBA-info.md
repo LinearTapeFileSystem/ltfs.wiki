@@ -2,6 +2,6 @@
 
 |  Vendor   | Model                         | OS    |
 |-----------|-------------------------------|-------|
-| HighPoint | RocketRAID 2722 SAS Controller| Linux |
+| HighPoint | RocketRAID 2722 SAS Controller| macOS |
 | ATTO      | ExpressSAS H680               | Linux |
 | N/A       | USB - SAS converter           | Linux |

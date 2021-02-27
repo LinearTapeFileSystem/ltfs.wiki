@@ -4,7 +4,7 @@ The file backend is a tape emulator on disk for LTFS.
 
 LTFS is roughly composed by 4 portions. FUSE-LTFS filesystem operation glue (ltfs_fuse), LTFS filesystem operation (ltfs_fsops), LTFS format spec handling (libltfs) and the tape backends.
 
-Tape backend is responsible for communication between libltfs and (physical) tape drive. It is pluggable and it is loaded by libltfs at runtime. So you can specify tape backend by an option for each commands. Default backend is specified by `/etc/ltfs.conf` and you can override it by `/etc/ltfs.conf.local`.
+Tape backend is responsible for communication between libltfs and (physical) tape drive. It is pluggable and it is loaded by libltfs at runtime. So you can specify tape backend by an option for each commands. Default backend is specified by `[INSTALL_PREFIX]/etc/ltfs.conf` and you can override it by `[INSTALL_PREFIX]/etc/ltfs.conf.local`.
 
 The backends handles SCSI command in it normally. Currently, following backends are available for using physical tape drive. (All backends only supports IBM tape drives at this time)
 

@@ -4,6 +4,7 @@
    * [[ltfs]]
    * [[mkltfs]]
    * [[ltfsck]]
+   * [[ltfsindextool]]
    * [[ltfs_ordered_copy]]
  - [[Logging configuration]]
  - [[Crash dump setting]]

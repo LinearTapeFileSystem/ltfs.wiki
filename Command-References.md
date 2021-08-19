@@ -3,5 +3,5 @@ Command References
 * [ltfs](./ltfs)
 * [mkltfs](./mkltfs)
 * [ltfsck](./ltfsck)
-* [ltfsindextool](./indextool)
+* [ltfsindextool](./ltfsindextool)
 * [ltfs_ordered_copy](./ltfs_ordered_copy)

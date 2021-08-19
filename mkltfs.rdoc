@@ -98,4 +98,4 @@ ADVANCED OPTIONS (EXPERIMENTAL)
               takes over 3 hours. Once you start, you cannot interrupt it.
 
 SEE ALSO
-       ltfs-sde(8), ltfsck(8), tape-backend(4), kmi-backend(4), ltfs.conf(5).
+       ltfs(8), ltfsck(8), tape-backend(4), kmi-backend(4), ltfs.conf(5).

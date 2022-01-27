@@ -9,6 +9,7 @@
  - [[Logging configuration]]
  - [[Crash dump setting]]
  - [[HBA info]]
+ - [[IBM lin_tape driver support]]
 # For developers
  - [[Build Environments]]
  - [[Architecture of LTFS]]

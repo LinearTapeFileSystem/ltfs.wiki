@@ -10,6 +10,10 @@
  - [[Crash dump setting]]
  - [[HBA info]]
  - [[IBM lin_tape driver support]]
+
+# FAQ
+ - No item at this time
+
 # For developers
  - [[Build Environments]]
  - [[Architecture of LTFS]]

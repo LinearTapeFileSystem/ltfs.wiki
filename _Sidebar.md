@@ -9,6 +9,7 @@
  - [[Logging configuration]]
  - [[Crash dump setting]]
  - [[HBA info]]
+   * [[Confirmed HBA list]]
  - [[IBM lin_tape driver support]]
 
 # FAQ

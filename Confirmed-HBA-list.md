@@ -16,4 +16,4 @@ PLEASE DO NOT open any issue that LTFS doesn't work on the HBA listed in this pa
 
 # How to report a HBA to the project
 
-Create a issue using `HBA report` template. It will be reflected into this page within a week approximetly.
+Create a issue using `HBA report` template. It will be reflected into this page within a week approximately.

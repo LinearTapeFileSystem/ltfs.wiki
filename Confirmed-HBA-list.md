@@ -8,11 +8,12 @@ PLEASE DO NOT open any issue that LTFS doesn't work on the HBA listed in this pa
 
 # List
 
-| HBA type | Vendor | I/F type (FC, SAS etc) | OS  | LTFS version or commit hash | Reporter | Date reported | Note | 
-| -------- | ------ | ---------------------- | --- | --------------------------- | -------- | ------------- | ---- | 
-|          |        |                        |     |                             |          |               |      | 
-|          |        |                        |     |                             |          |               |      | 
-|          |        |                        |     |                             |          |               |      | 
+| HBA         | Vendor       | I/F      | OS                 | LTFS version | Reporter                                    | Date reported | Note |
+| ----------- | ------------ | ---------| ------------------ | ------------ | ------------------------------------------- | ------------- | ---- |
+| 9500-16i    | Broadcom/LSI | SAS      | Ubuntu 24.04.2 LTS | 2.4.7        | [concrete11](https://github.com/concrete11) | 2025/04/02    | IT mode FW v32.00.00.00, Tandberg/HPE LTO-6 Standalone drive |
+| 9500-16i    | Broadcom/LSI | SAS      | Ubuntu 24.04.2 LTS | 2.4.7        | [concrete11](https://github.com/concrete11) | 2025/04/02    | IT mode FW v32.00.00.00, Quantum Ultrium 6-H Standalone drive |
+| LSI 9205-8i | LSI          | SAS      | Ubuntu 24.04.2 LTS | 2.4.7        | [concrete11](https://github.com/concrete11) | 2025/04/02    | IT mode, Tandberg/HPE LTO-6 Standalone drive |
+
 
 # How to report a HBA to the project
 

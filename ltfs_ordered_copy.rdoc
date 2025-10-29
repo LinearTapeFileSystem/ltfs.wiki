@@ -50,7 +50,7 @@ COMMAND EXAMPLES
 
        Copy directory /foo/ddd and /foo/DDD to directory /bar/
 
-              % ltfs_ordered_copy /foo/ddd /foo/DDD /bar
+              % ltfs_ordered_copy -r /foo/ddd /foo/DDD /bar
 
    HOW TO USE WITH FIND COMMAND
        Copy all files under /foo/ddd to directory /bar

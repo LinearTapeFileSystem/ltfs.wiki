@@ -1,12 +1,14 @@
 # Prerequisites for build
 
+This list does not provide "package name" in each OS/distro. It just show required components for building LTFS. They are really famous one and we assume developer who wants to participate into this project can resolve really easily.
+
 - Linux
   * automake 1.13.4 or later
   * autoconf 2.69 or later
   * libtool 2.4.2 or later
   * fuse 2.6.0 or later
   * uuid 1.36 or later (Linux)
-  * libxml-2.0 2.6.16 or later
+  * libxml2 2.6.16 or later
   * net-snmp 5.3 or later
   * icu4c 4.8 or later
 

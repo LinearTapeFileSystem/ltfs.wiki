@@ -66,6 +66,8 @@ You can see a file `filedebug_tc_conf.xml` in a virtual tape directory. This fil
   - "L6": LTO6
   - "L7": LTO7
   - "L8": LTO8
+  - "L9": LTO9
+  - "LA": LTO10
   - "JB": JB for TS11x0
   - "JX": JX for TS11x0
   - "JC": JC for TS11x0
@@ -74,18 +76,25 @@ You can see a file `filedebug_tc_conf.xml` in a virtual tape directory. This fil
   - "JD": JD for TS11x0
   - "JL": JL for TS11x0
   - "JZ": JZ for TS11x0
+  - "JM": JM for TS11x0
+  - "JE": JE for TS11x0
+  - "JF": JF for TS11x0
 * density code: Density code of this tape. Defined densities are below (in tape_ops.h) but you can specify any density code. 
   - LTO5: 0x58
   - LTO6: 0x5A
   - LTO7: 0x5C
   - LTOM8: 0x5D
   - LTO8: 0x5E
+  - LTO9: 0x60
+  - LTO10: 0x62
   - J4: 0x54
   - J4E: 0x74
   - J5: 0x55
   - J5E: 0x75
   - J5A: 0x56
   - J5AE: 0x76
+  - J6: 0x57
+  - J7: 0x59
 
 # File format definitions
 
